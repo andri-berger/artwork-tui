@@ -13,6 +13,10 @@ The tool emerged from a simple frustration: existing creative layout tools are e
 
 <table>
     <tr>
+        <td width="100%" style="font-size:11px;" valign="top"><a href="artwork-d/00-layout.png">
+        <img src="artwork-d/00-layout.png" alt="Layout demo"></a></td>
+    </tr>
+    <tr>
         <td width="50%" style="font-size:11px;" valign="top"><a href="artwork-d/00-layout.png">
         <img src="artwork-d/00-layout.png" alt="Layout demo"></a></td>
         <td width="50%" style="font-size:11px;" valign="top"><a href="artwork-d/01-style.png">
