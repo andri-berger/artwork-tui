@@ -50,6 +50,8 @@ The tool emerged from a simple frustration: existing creative layout tools are e
          <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/10-tabs.png">
         <img src="artwork-d/10-tabs.png" alt="Six tabs demo"></a></td>
     </tr>
+</table>
+<table>
     <tr>
        <td width="25%" style="font-size:11px;" valign="top"><a href="artwork-d/11-edit.png">
         <img src="artwork-d/11-edit.png" alt="Edit a cell demo"></a></td>
