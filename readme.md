@@ -17,8 +17,6 @@ The tool emerged from a simple frustration: existing creative layout tools are e
         <td width="100%" style="font-size:11px;" valign="top"><a href="artwork-d/00-layout.png">
         <img src="artwork-d/00-layout.png" alt="Layout demo"></a></td>
     </tr>
-</table>
-<table>
     <tr>
        <td width="50%" style="font-size:11px;" valign="top"><a href="artwork-d/01-style.png">
         <img src="artwork-d/01-style.png" alt="Styling demo"></a></td>
@@ -31,8 +29,6 @@ The tool emerged from a simple frustration: existing creative layout tools are e
          <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/04-create.png">
         <img src="artwork-d/04-create.png" alt="Create demo"></a></td>
     </tr>
-</table>
-<table>
     <tr>
        <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/05-seed.png">
         <img src="artwork-d/05-seed.png" alt="Seed lock demo"></a></td>
@@ -50,8 +46,6 @@ The tool emerged from a simple frustration: existing creative layout tools are e
          <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/10-tabs.png">
         <img src="artwork-d/10-tabs.png" alt="Six tabs demo"></a></td>
     </tr>
-</table>
-<table>
     <tr>
        <td width="25%" style="font-size:11px;" valign="top"><a href="artwork-d/11-edit.png">
         <img src="artwork-d/11-edit.png" alt="Edit a cell demo"></a></td>
@@ -61,7 +55,6 @@ The tool emerged from a simple frustration: existing creative layout tools are e
         <img src="artwork-d/13-themes.png" alt="Themes demo"></a></td>
         <td width="25%" style="font-size:11px;" valign="top"><a href="artwork-d/14-fx.png">
         <img src="artwork-d/14-fx.png" alt="Effects demo"></a></td>
-        <td width="25%"></td>
     </tr>
 </table>
 
