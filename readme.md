@@ -20,50 +20,46 @@ The tool emerged from a simple frustration: existing creative layout tools are e
 </table>
 <table>
     <tr>
-        <td width="50%" style="font-size:11px;" valign="top"><a href="artwork-d/00-layout.png">
-        <img src="artwork-d/00-layout.png" alt="Layout demo"></a></td>
-        <td width="50%" style="font-size:11px;" valign="top"><a href="artwork-d/01-style.png">
+       <td width="50%" style="font-size:11px;" valign="top"><a href="artwork-d/01-style.png">
         <img src="artwork-d/01-style.png" alt="Styling demo"></a></td>
+         <td width="50%" style="font-size:11px;" valign="top"><a href="artwork-d/02-text.png">
+        <img src="artwork-d/02-text.png" alt="Text demo"></a></td>
     </tr>
     <tr>
-        <td width="50%" style="font-size:11px;" valign="top"><a href="artwork-d/02-text.png">
-        <img src="artwork-d/02-text.png" alt="Text demo"></a></td>
-        <td width="50%" style="font-size:11px;" valign="top"><a href="artwork-d/03-picture.png">
+       <td width="50%" style="font-size:11px;" valign="top"><a href="artwork-d/03-picture.png">
         <img src="artwork-d/03-picture.png" alt="Image demo"></a></td>
+         <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/04-create.png">
+        <img src="artwork-d/04-create.png" alt="Create demo"></a></td>
     </tr>
 </table>
 <table>
     <tr>
-        <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/04-create.png">
-        <img src="artwork-d/04-create.png" alt="Create demo"></a></td>
-        <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/05-seed.png">
+       <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/05-seed.png">
         <img src="artwork-d/05-seed.png" alt="Seed lock demo"></a></td>
         <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/06-
         clear.png">
         <img src="artwork-d/06-clear.png" alt="Clear demo"></a></td>
+         <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/07-export.png">
+        <img src="artwork-d/07-export.png" alt="Export demo"></a></td>
     </tr>
     <tr>
-        <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/07-export.png">
-        <img src="artwork-d/07-export.png" alt="Export demo"></a></td>
-        <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/08-reopen.png">
+       <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/08-reopen.png">
         <img src="artwork-d/08-reopen.png" alt="Reopen a project demo"></a></td>
         <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/09-font.png">
         <img src="artwork-d/09-font.png" alt="Fonts demo"></a></td>
-    </tr>
-    <tr>
-        <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/10-tabs.png">
+         <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/10-tabs.png">
         <img src="artwork-d/10-tabs.png" alt="Six tabs demo"></a></td>
-        <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/11-edit.png">
-        <img src="artwork-d/11-edit.png" alt="Edit a cell demo"></a></td>
-        <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/12-clipped.png">
-        <img src="artwork-d/12-clipped.png" alt="Cut, copy, paste demo"></a></td>
     </tr>
     <tr>
-        <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/13-themes.png">
+       <td width="25%" style="font-size:11px;" valign="top"><a href="artwork-d/11-edit.png">
+        <img src="artwork-d/11-edit.png" alt="Edit a cell demo"></a></td>
+        <td width="25%" style="font-size:11px;" valign="top"><a href="artwork-d/12-clipped.png">
+        <img src="artwork-d/12-clipped.png" alt="Cut, copy, paste demo"></a></td>
+         <td width="25%" style="font-size:11px;" valign="top"><a href="artwork-d/13-themes.png">
         <img src="artwork-d/13-themes.png" alt="Themes demo"></a></td>
-        <td width="33%" style="font-size:11px;" valign="top"><a href="artwork-d/14-fx.png">
+        <td width="25%" style="font-size:11px;" valign="top"><a href="artwork-d/14-fx.png">
         <img src="artwork-d/14-fx.png" alt="Effects demo"></a></td>
-        <td width="33%"></td>
+        <td width="25%"></td>
     </tr>
 </table>
 
